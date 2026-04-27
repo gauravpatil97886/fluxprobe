@@ -1,0 +1,15 @@
+services:
+  fluxprobe:
+    build: .
+    image: fluxprobe:latest
+    container_name: fluxprobe
+    stdin_open: true
+    tty: true
+    network_mode: host
+    volumes:
+      - fluxprobe_data:/data
+    environment:
+      FLUXPROBE_LOG_LEVEL: info
+
+volumes:
+  fluxprobe_data:
