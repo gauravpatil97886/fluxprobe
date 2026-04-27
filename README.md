@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1919" height="1004" alt="image" src="https://github.com/user-attachments/assets/e412cdfd-8ee7-41bc-95bc-3742c44695b7" /><div align="center">
 
 # FluxProbe
 
@@ -23,6 +23,7 @@
 ![FluxProbe demo](docs/demo.gif)
 
 <sub>Demo recorded against the bundled dummy API. Regenerate with <code>vhs docs/demo.tape</code> — see <a href="docs/README.md">docs/README.md</a>.</sub>
+<img width="1919" height="1004" alt="image" src="https://github.com/user-attachments/assets/8c801635-2c3b-483d-b15b-2c9a36434e7c" />
 
 </div>
 
