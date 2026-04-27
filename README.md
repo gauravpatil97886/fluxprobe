@@ -1,5 +1,3 @@
-<img width="1919" height="1004" alt="image" src="https://github.com/user-attachments/assets/e412cdfd-8ee7-41bc-95bc-3742c44695b7" /><div align="center">
-
 # FluxProbe
 
 **The HTTP load tester that fits in your terminal — and tells you what to do next.**
